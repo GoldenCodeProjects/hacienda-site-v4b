@@ -1,0 +1,3208 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="4fa826fd-8b3f-48f8-b39c-7182a7886648.js"></script>
+  <link rel="preconnect" href="https://crm.goldensub.com">
+  <link rel="dns-prefetch" href="https://crm.goldensub.com">
+</head>
+<body>
+
+<x-dc>
+<helmet>
+<style>/* ============================================================
+   GOLDEN SUB — Colors & Type
+   Single source of truth. Import from any HTML in this system.
+   ============================================================ */
+
+/* ---------- Fonts ----------
+   Avenir is the brand spec but is licensed; the closest open
+   substitute is Nunito Sans (geometric, friendly, similar weight
+   curve). Display layer uses Cormorant Garamond for that
+   "premium / serif-forward" feel called out in brand brief.
+   Flag: replace these @imports with real Avenir webfonts when
+   licensed files are supplied — keep the variable names. */
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("487b24ba-cb67-4512-b84a-5281587771d1.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("5504e10b-6478-4673-89c6-34e06eef60a3.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("beede95b-d943-432d-9268-067b82ad0d6c.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("92393156-026b-44ed-920c-f3a5cd2de554.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("40eca72c-21d5-4dc3-ae6f-fe7f06ae988b.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("487b24ba-cb67-4512-b84a-5281587771d1.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("5504e10b-6478-4673-89c6-34e06eef60a3.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("beede95b-d943-432d-9268-067b82ad0d6c.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("92393156-026b-44ed-920c-f3a5cd2de554.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("40eca72c-21d5-4dc3-ae6f-fe7f06ae988b.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("90274b90-6533-4dfa-82ff-647ed42b6103.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("271e5c70-9247-4f06-83d9-53dba45ec182.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fc3fd439-ed6b-49be-821e-e0a81e413c9b.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("db08bd92-902e-4938-9c3a-0b0fd03b594a.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("814120c2-97bc-45dc-8e17-1da637c9c601.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("80062d89-2197-4e43-9ee4-de828ba4b8f4.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("90274b90-6533-4dfa-82ff-647ed42b6103.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("271e5c70-9247-4f06-83d9-53dba45ec182.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fc3fd439-ed6b-49be-821e-e0a81e413c9b.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("db08bd92-902e-4938-9c3a-0b0fd03b594a.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("814120c2-97bc-45dc-8e17-1da637c9c601.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("80062d89-2197-4e43-9ee4-de828ba4b8f4.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("1862fa41-7f93-4f46-afb7-bec26cca87e4.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("7f9a6d45-329a-47d2-aa24-d4715d82c8bf.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("2b060992-dfd5-4d2f-8677-63a6ee416c5c.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("44841b6d-4898-4f72-a87c-1de99465304a.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("827a75b8-cbcd-42a4-9662-d88a63f306f8.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+:root {
+  /* ---------- Palette: Gold ---------- */
+  --gold-50:  #FBF6E4;
+  --gold-100: #F2E5B5;
+  --gold-200: #E6D285;
+  --gold-300: #D4B65C;   /* highlight, light copy on dark */
+  --gold-400: #C9A249;   /* logo stroke variant */
+  --gold-500: #BD9B3A;   /* PRIMARY — the Golden Sub gold */
+  --gold-600: #A8862C;   /* press / dark-hover */
+  --gold-700: #8C7128;   /* deep gold, divider on cream */
+  --gold-800: #5E4C1B;   /* shadow gold */
+  --gold-900: #2F260D;
+
+  /* ---------- Palette: Ink / Black ---------- */
+  --ink-0:    #000000;
+  --ink-50:   #FAF7F0;   /* near-white, paper */
+  --ink-100:  #F4EFE3;   /* SAND — secondary surface */
+  --ink-200:  #E6DFCC;
+  --ink-300:  #C9C0A8;
+  --ink-400:  #8C8478;   /* mid neutral, muted copy on cream */
+  --ink-500:  #5A554C;
+  --ink-600:  #3A3631;
+  --ink-700:  #2A2826;   /* charcoal */
+  --ink-800:  #1A1A1A;   /* primary ink, dark surface */
+  --ink-900:  #0A0A0A;   /* PRIMARY DARK — page bg in dark mode */
+
+  /* ---------- Palette: Sea (oceanic accent, used sparingly) ---------- */
+  --sea-300:  #4E7D94;
+  --sea-500:  #1E3A4C;
+  --sea-700:  #0E2333;
+
+  /* ---------- Semantic foreground / background ---------- */
+  --bg:        var(--ink-50);          /* default page */
+  --bg-alt:    var(--ink-100);         /* alternating sections (sand) */
+  --bg-dark:   var(--ink-900);         /* deep hero bg */
+  --bg-card:   #FFFFFF;
+
+  --fg-1:      var(--ink-900);         /* primary text */
+  --fg-2:      var(--ink-600);         /* body copy */
+  --fg-3:      var(--ink-400);         /* muted, captions */
+  --fg-on-dark:#FAF7F0;
+  --fg-on-gold:var(--ink-900);
+
+  --accent:    var(--gold-500);        /* primary brand */
+  --accent-hi: var(--gold-300);        /* lighter accent (on dark) */
+  --accent-lo: var(--gold-700);        /* deeper accent (on light) */
+
+  /* ---------- Status ---------- */
+  --success:   #3F8A5F;
+  --warning:   #C98A2A;
+  --danger:    #B23A2E;
+  --info:      var(--sea-500);
+
+  /* ---------- Borders ---------- */
+  --line-1:    rgba(10,10,10,0.08);
+  --line-2:    rgba(10,10,10,0.16);
+  --line-gold: rgba(189,155,58,0.45);
+  --line-on-dark: rgba(244,239,227,0.16);
+
+  /* ---------- Radii ---------- */
+  --r-0: 0;
+  --r-1: 2px;
+  --r-2: 4px;
+  --r-3: 8px;
+  --r-4: 12px;
+  --r-5: 20px;
+  --r-pill: 999px;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-1: 0 1px 2px rgba(10,10,10,0.06), 0 1px 3px rgba(10,10,10,0.05);
+  --shadow-2: 0 4px 12px rgba(10,10,10,0.08), 0 2px 4px rgba(10,10,10,0.04);
+  --shadow-3: 0 18px 36px rgba(10,10,10,0.14), 0 6px 12px rgba(10,10,10,0.08);
+  --shadow-gold: 0 12px 32px rgba(189,155,58,0.28), 0 2px 6px rgba(189,155,58,0.18);
+  --shadow-inset: inset 0 1px 0 rgba(255,255,255,0.04), inset 0 -1px 0 rgba(0,0,0,0.4);
+
+  /* ---------- Type: stacks ---------- */
+  --font-display: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-sans:    'Nunito Sans', 'Avenir Next', 'Avenir', 'Segoe UI', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ---------- Type: scale ----------
+     Designed for a premium serif-display / sans-body pairing.
+     Display uses tighter leading; body breathes a little. */
+  --t-display-1: 700 88px/1.04 var(--font-display);   /* hero */
+  --t-display-2: 600 64px/1.08 var(--font-display);   /* big section */
+  --t-display-3: 500 44px/1.14 var(--font-display);   /* section heading */
+  --t-h1:        700 40px/1.2  var(--font-sans);
+  --t-h2:        700 28px/1.28 var(--font-sans);
+  --t-h3:        600 22px/1.32 var(--font-sans);
+  --t-h4:        700 16px/1.4  var(--font-sans);
+
+  --t-body-lg:   400 19px/1.55 var(--font-sans);
+  --t-body:      400 16px/1.6  var(--font-sans);
+  --t-body-sm:   400 14px/1.55 var(--font-sans);
+  --t-caption:   500 12px/1.4  var(--font-sans);
+
+  --t-eyebrow:   700 12px/1.2  var(--font-sans);   /* + uppercase + tracking */
+  --t-quote:     500 italic 26px/1.4 var(--font-display);
+  --t-mono:      400 13px/1.5 var(--font-mono);
+
+  /* tracking helpers */
+  --tracking-eyebrow: 0.18em;
+  --tracking-display: -0.01em;
+  --tracking-tight:   -0.015em;
+
+  /* motion */
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:   140ms;
+  --dur-base:   220ms;
+  --dur-slow:   420ms;
+}
+
+/* ---------- Element defaults ---------- */
+html, body {
+  background: var(--bg);
+  color: var(--fg-1);
+  font: var(--t-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1 { font: var(--t-h1); letter-spacing: var(--tracking-tight); margin: 0; }
+h2 { font: var(--t-h2); letter-spacing: var(--tracking-tight); margin: 0; }
+h3 { font: var(--t-h3); margin: 0; }
+h4 { font: var(--t-h4); margin: 0; }
+p  { font: var(--t-body); color: var(--fg-2); margin: 0; text-wrap: pretty; }
+
+.display-1 { font: var(--t-display-1); letter-spacing: var(--tracking-display); }
+.display-2 { font: var(--t-display-2); letter-spacing: var(--tracking-display); }
+.display-3 { font: var(--t-display-3); letter-spacing: var(--tracking-display); }
+.eyebrow   { font: var(--t-eyebrow); letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--accent); }
+.quote     { font: var(--t-quote); color: var(--fg-1); }
+.caption   { font: var(--t-caption); color: var(--fg-3); letter-spacing: 0.04em; }
+.mono      { font: var(--t-mono); }
+
+/* Stylistic device: gold rule underline used through the brand */
+.gold-rule {
+  display: inline-block;
+  height: 2px;
+  width: 56px;
+  background: var(--accent);
+  margin: 0 0 var(--s-4) 0;
+}
+
+::selection { background: var(--gold-500); color: var(--ink-900); }
+</style>
+<style>/* Shared components stylesheet, loaded by component preview cards
+   and the UI kits. Keep all interactive states defined here. */
+/* ============================================================
+   GOLDEN SUB — Colors & Type
+   Single source of truth. Import from any HTML in this system.
+   ============================================================ */
+
+/* ---------- Fonts ----------
+   Avenir is the brand spec but is licensed; the closest open
+   substitute is Nunito Sans (geometric, friendly, similar weight
+   curve). Display layer uses Cormorant Garamond for that
+   "premium / serif-forward" feel called out in brand brief.
+   Flag: replace these @imports with real Avenir webfonts when
+   licensed files are supplied — keep the variable names. */
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("487b24ba-cb67-4512-b84a-5281587771d1.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("5504e10b-6478-4673-89c6-34e06eef60a3.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("beede95b-d943-432d-9268-067b82ad0d6c.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("92393156-026b-44ed-920c-f3a5cd2de554.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("40eca72c-21d5-4dc3-ae6f-fe7f06ae988b.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("487b24ba-cb67-4512-b84a-5281587771d1.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("5504e10b-6478-4673-89c6-34e06eef60a3.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("beede95b-d943-432d-9268-067b82ad0d6c.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("92393156-026b-44ed-920c-f3a5cd2de554.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("40eca72c-21d5-4dc3-ae6f-fe7f06ae988b.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("cb6f8c18-6a53-426b-a7a4-593a2725f2a5.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("ac9ba3ab-1e18-4d5e-a96c-0bfa83d87697.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("e3f5bf36-644f-4de0-9e1f-d7213f035435.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("c457c9b3-8caa-4777-96a2-2c540b0f4f20.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("48e3a50c-7382-4467-a3a3-a244513fe42d.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("90274b90-6533-4dfa-82ff-647ed42b6103.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("271e5c70-9247-4f06-83d9-53dba45ec182.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fc3fd439-ed6b-49be-821e-e0a81e413c9b.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("db08bd92-902e-4938-9c3a-0b0fd03b594a.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("814120c2-97bc-45dc-8e17-1da637c9c601.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("80062d89-2197-4e43-9ee4-de828ba4b8f4.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("90274b90-6533-4dfa-82ff-647ed42b6103.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("271e5c70-9247-4f06-83d9-53dba45ec182.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fc3fd439-ed6b-49be-821e-e0a81e413c9b.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("db08bd92-902e-4938-9c3a-0b0fd03b594a.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("814120c2-97bc-45dc-8e17-1da637c9c601.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("80062d89-2197-4e43-9ee4-de828ba4b8f4.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("1862fa41-7f93-4f46-afb7-bec26cca87e4.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("7f9a6d45-329a-47d2-aa24-d4715d82c8bf.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("2b060992-dfd5-4d2f-8677-63a6ee416c5c.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("44841b6d-4898-4f72-a87c-1de99465304a.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("827a75b8-cbcd-42a4-9662-d88a63f306f8.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("aebb8b18-030e-4b1b-bbe9-787bf129cacf.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fb8079e3-d7b3-4ec9-a448-c994ce11014a.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("db343c51-e7f6-47b7-9681-c28bf9b4d66b.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf6ceb86-a230-4e1b-9ff1-90d38b05478b.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("b636d296-baca-4d7e-8662-673c16fb5d62.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+:root {
+  /* ---------- Palette: Gold ---------- */
+  --gold-50:  #FBF6E4;
+  --gold-100: #F2E5B5;
+  --gold-200: #E6D285;
+  --gold-300: #D4B65C;   /* highlight, light copy on dark */
+  --gold-400: #C9A249;   /* logo stroke variant */
+  --gold-500: #BD9B3A;   /* PRIMARY — the Golden Sub gold */
+  --gold-600: #A8862C;   /* press / dark-hover */
+  --gold-700: #8C7128;   /* deep gold, divider on cream */
+  --gold-800: #5E4C1B;   /* shadow gold */
+  --gold-900: #2F260D;
+
+  /* ---------- Palette: Ink / Black ---------- */
+  --ink-0:    #000000;
+  --ink-50:   #FAF7F0;   /* near-white, paper */
+  --ink-100:  #F4EFE3;   /* SAND — secondary surface */
+  --ink-200:  #E6DFCC;
+  --ink-300:  #C9C0A8;
+  --ink-400:  #8C8478;   /* mid neutral, muted copy on cream */
+  --ink-500:  #5A554C;
+  --ink-600:  #3A3631;
+  --ink-700:  #2A2826;   /* charcoal */
+  --ink-800:  #1A1A1A;   /* primary ink, dark surface */
+  --ink-900:  #0A0A0A;   /* PRIMARY DARK — page bg in dark mode */
+
+  /* ---------- Palette: Sea (oceanic accent, used sparingly) ---------- */
+  --sea-300:  #4E7D94;
+  --sea-500:  #1E3A4C;
+  --sea-700:  #0E2333;
+
+  /* ---------- Semantic foreground / background ---------- */
+  --bg:        var(--ink-50);          /* default page */
+  --bg-alt:    var(--ink-100);         /* alternating sections (sand) */
+  --bg-dark:   var(--ink-900);         /* deep hero bg */
+  --bg-card:   #FFFFFF;
+
+  --fg-1:      var(--ink-900);         /* primary text */
+  --fg-2:      var(--ink-600);         /* body copy */
+  --fg-3:      var(--ink-400);         /* muted, captions */
+  --fg-on-dark:#FAF7F0;
+  --fg-on-gold:var(--ink-900);
+
+  --accent:    var(--gold-500);        /* primary brand */
+  --accent-hi: var(--gold-300);        /* lighter accent (on dark) */
+  --accent-lo: var(--gold-700);        /* deeper accent (on light) */
+
+  /* ---------- Status ---------- */
+  --success:   #3F8A5F;
+  --warning:   #C98A2A;
+  --danger:    #B23A2E;
+  --info:      var(--sea-500);
+
+  /* ---------- Borders ---------- */
+  --line-1:    rgba(10,10,10,0.08);
+  --line-2:    rgba(10,10,10,0.16);
+  --line-gold: rgba(189,155,58,0.45);
+  --line-on-dark: rgba(244,239,227,0.16);
+
+  /* ---------- Radii ---------- */
+  --r-0: 0;
+  --r-1: 2px;
+  --r-2: 4px;
+  --r-3: 8px;
+  --r-4: 12px;
+  --r-5: 20px;
+  --r-pill: 999px;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-1: 0 1px 2px rgba(10,10,10,0.06), 0 1px 3px rgba(10,10,10,0.05);
+  --shadow-2: 0 4px 12px rgba(10,10,10,0.08), 0 2px 4px rgba(10,10,10,0.04);
+  --shadow-3: 0 18px 36px rgba(10,10,10,0.14), 0 6px 12px rgba(10,10,10,0.08);
+  --shadow-gold: 0 12px 32px rgba(189,155,58,0.28), 0 2px 6px rgba(189,155,58,0.18);
+  --shadow-inset: inset 0 1px 0 rgba(255,255,255,0.04), inset 0 -1px 0 rgba(0,0,0,0.4);
+
+  /* ---------- Type: stacks ---------- */
+  --font-display: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-sans:    'Nunito Sans', 'Avenir Next', 'Avenir', 'Segoe UI', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ---------- Type: scale ----------
+     Designed for a premium serif-display / sans-body pairing.
+     Display uses tighter leading; body breathes a little. */
+  --t-display-1: 700 88px/1.04 var(--font-display);   /* hero */
+  --t-display-2: 600 64px/1.08 var(--font-display);   /* big section */
+  --t-display-3: 500 44px/1.14 var(--font-display);   /* section heading */
+  --t-h1:        700 40px/1.2  var(--font-sans);
+  --t-h2:        700 28px/1.28 var(--font-sans);
+  --t-h3:        600 22px/1.32 var(--font-sans);
+  --t-h4:        700 16px/1.4  var(--font-sans);
+
+  --t-body-lg:   400 19px/1.55 var(--font-sans);
+  --t-body:      400 16px/1.6  var(--font-sans);
+  --t-body-sm:   400 14px/1.55 var(--font-sans);
+  --t-caption:   500 12px/1.4  var(--font-sans);
+
+  --t-eyebrow:   700 12px/1.2  var(--font-sans);   /* + uppercase + tracking */
+  --t-quote:     500 italic 26px/1.4 var(--font-display);
+  --t-mono:      400 13px/1.5 var(--font-mono);
+
+  /* tracking helpers */
+  --tracking-eyebrow: 0.18em;
+  --tracking-display: -0.01em;
+  --tracking-tight:   -0.015em;
+
+  /* motion */
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:   140ms;
+  --dur-base:   220ms;
+  --dur-slow:   420ms;
+}
+
+/* ---------- Element defaults ---------- */
+html, body {
+  background: var(--bg);
+  color: var(--fg-1);
+  font: var(--t-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1 { font: var(--t-h1); letter-spacing: var(--tracking-tight); margin: 0; }
+h2 { font: var(--t-h2); letter-spacing: var(--tracking-tight); margin: 0; }
+h3 { font: var(--t-h3); margin: 0; }
+h4 { font: var(--t-h4); margin: 0; }
+p  { font: var(--t-body); color: var(--fg-2); margin: 0; text-wrap: pretty; }
+
+.display-1 { font: var(--t-display-1); letter-spacing: var(--tracking-display); }
+.display-2 { font: var(--t-display-2); letter-spacing: var(--tracking-display); }
+.display-3 { font: var(--t-display-3); letter-spacing: var(--tracking-display); }
+.eyebrow   { font: var(--t-eyebrow); letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--accent); }
+.quote     { font: var(--t-quote); color: var(--fg-1); }
+.caption   { font: var(--t-caption); color: var(--fg-3); letter-spacing: 0.04em; }
+.mono      { font: var(--t-mono); }
+
+/* Stylistic device: gold rule underline used through the brand */
+.gold-rule {
+  display: inline-block;
+  height: 2px;
+  width: 56px;
+  background: var(--accent);
+  margin: 0 0 var(--s-4) 0;
+}
+
+::selection { background: var(--gold-500); color: var(--ink-900); }
+
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  font: 700 15px/1 var(--font-sans);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  border: none;
+  border-radius: var(--r-pill);
+  cursor: pointer;
+  transition: background var(--dur-base) var(--ease-out),
+              color var(--dur-base) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out),
+              transform var(--dur-fast) var(--ease-out);
+  user-select: none;
+}
+.btn--primary {
+  background: var(--gold-500);
+  color: var(--ink-900);
+  box-shadow: var(--shadow-gold);
+}
+.btn--primary:hover { background: var(--gold-600); box-shadow: 0 8px 22px rgba(189,155,58,0.22); }
+.btn--primary:active { transform: translateY(1px); box-shadow: var(--shadow-1); }
+
+.btn--secondary-dark {
+  background: transparent;
+  color: var(--gold-500);
+  border: 1.5px solid var(--gold-500);
+}
+.btn--secondary-dark:hover { background: var(--gold-500); color: var(--ink-900); }
+
+.btn--secondary-light {
+  background: transparent;
+  color: var(--ink-900);
+  border: 1.5px solid var(--ink-900);
+}
+.btn--secondary-light:hover { background: var(--ink-900); color: var(--ink-50); }
+
+.btn--ghost {
+  background: transparent;
+  color: var(--gold-500);
+  padding-left: 0; padding-right: 0;
+  border-radius: 0;
+}
+.btn--ghost::after {
+  content: ""; display:block; width: 100%; height: 1.5px; background: currentColor;
+  position: absolute; bottom: 6px; left: 0;
+  transform-origin: left center;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+.btn--ghost { position: relative; padding-bottom: 12px; }
+.btn--ghost:hover::after { transform: scaleX(1.05); }
+
+.btn--sm { padding: 9px 18px; font-size: 13px; }
+.btn--lg { padding: 18px 36px; font-size: 16px; }
+
+/* ============================================================
+   INPUTS
+   ============================================================ */
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field-label {
+  font: var(--t-caption); color: var(--fg-2);
+  letter-spacing: 0.04em;
+}
+.input, .textarea, .select {
+  font: var(--t-body);
+  background: var(--bg-card);
+  color: var(--fg-1);
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-3);
+  padding: 12px 14px;
+  transition: border-color var(--dur-base) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out);
+  outline: none;
+}
+.input:focus, .textarea:focus, .select:focus {
+  border-color: var(--gold-500);
+  box-shadow: 0 0 0 4px rgba(189,155,58,0.16);
+}
+.input::placeholder, .textarea::placeholder { color: var(--fg-3); }
+.input--dark, .textarea--dark, .select--dark {
+  background: var(--ink-800);
+  color: var(--ink-50);
+  border: 1px solid var(--line-on-dark);
+}
+.input--dark:focus { border-color: var(--gold-500); box-shadow: 0 0 0 4px rgba(189,155,58,0.18); }
+
+/* ============================================================
+   CARDS
+   ============================================================ */
+.card-srv {
+  background: var(--bg-card);
+  border-radius: var(--r-3);
+  overflow: hidden;
+  box-shadow: var(--shadow-2);
+  transition: box-shadow var(--dur-base) var(--ease-out);
+}
+.card-srv:hover { box-shadow: var(--shadow-3); }
+.card-srv .media { aspect-ratio: 4/3; background: var(--ink-200) center/cover; }
+.card-srv .body { padding: 20px 22px 24px; }
+.card-srv .body .gold-rule { width: 32px; margin-bottom: 12px; }
+.card-srv .body h3 { font: var(--t-h3); margin-bottom: 8px; }
+.card-srv .body p { font: var(--t-body-sm); color: var(--fg-2); }
+
+/* ============================================================
+   BADGES & TAGS
+   ============================================================ */
+.tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 12px;
+  font: 600 12px/1.4 var(--font-sans);
+  letter-spacing: 0.04em;
+  border-radius: var(--r-pill);
+}
+.tag--gold { background: rgba(189,155,58,0.12); color: var(--gold-700); }
+.tag--gold-solid { background: var(--gold-500); color: var(--ink-900); }
+.tag--ink { background: var(--ink-100); color: var(--ink-700); }
+.tag--outline-dark { border: 1px solid var(--line-on-dark); color: var(--ink-50); background: transparent; }
+.tag--success { background: rgba(63,138,95,0.14); color: var(--success); }
+.tag--warning { background: rgba(201,138,42,0.14); color: var(--warning); }
+.tag--danger { background: rgba(178,58,46,0.14); color: var(--danger); }
+
+/* ============================================================
+   NAV
+   ============================================================ */
+.gs-nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 32px;
+  background: rgba(10,10,10,0.78);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid var(--line-on-dark);
+  color: var(--ink-50);
+}
+.gs-nav__brand { display:flex; align-items:center; gap: 10px; }
+.gs-nav__brand img { height: 28px; }
+.gs-nav__links { display: flex; gap: 28px; align-items: center; }
+.gs-nav__links a {
+  color: var(--ink-50);
+  text-decoration: none;
+  font: 500 14px/1 var(--font-sans);
+  letter-spacing: 0.02em;
+  position: relative; padding-bottom: 4px;
+}
+.gs-nav__links a:hover { color: var(--gold-500); }
+.gs-nav__links a.active::after {
+  content: ""; position: absolute; left: 0; bottom: 0;
+  height: 2px; width: 100%; background: var(--gold-500);
+}
+
+/* ============================================================
+   EYEBROW / SECTION OPENER
+   ============================================================ */
+.section-opener { display:flex; flex-direction:column; gap: 12px; }
+.section-opener .gold-rule { margin: 0; }
+
+/* ============================================================
+   STAT
+   ============================================================ */
+.stat { display:flex; flex-direction:column; gap: 4px; }
+.stat .v { font: var(--t-display-2); color: var(--gold-500); letter-spacing: var(--tracking-display); }
+.stat .l { font: var(--t-caption); color: var(--fg-3); letter-spacing: 0.06em; text-transform: uppercase; }
+</style>
+<script src="4ff1157b-1be3-4eba-970d-c69e57a142b2.js"></script>
+<script src="2ef8a028-a92c-4844-bcbc-e4a9ae71874d.js"></script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #E0DFD7; }
+  * { box-sizing: border-box; }
+  @keyframes ha-kenburns { 0% { transform: scale(1.04); } 100% { transform: scale(1.14); } }
+  @keyframes ha-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(7px); } }
+  @keyframes ha-pulse { 0% { transform: scale(0.7); opacity:0.75; } 70% { transform: scale(2.6); opacity:0; } 100% { opacity:0; } }
+  .ha-cta-primary, .ha-cta-ghost { white-space: nowrap; }
+  .ha-wordmark { white-space: nowrap; }
+  .ha-nav-links a { white-space: nowrap; }
+  .ha-link { position: relative; }
+  .ha-link::after { content:""; position:absolute; left:0; bottom:-4px; height:1px; width:0; background:#CDB793; transition: width .28s cubic-bezier(0.16,1,0.3,1); }
+  .ha-link:hover::after { width:100%; }
+  .ha-cta-primary:hover { background:#9C8362 !important; }
+  .ha-wa { transition: transform .25s ease, box-shadow .25s ease; }
+  .ha-wa:hover { transform: scale(1.08); box-shadow: 0 14px 34px rgba(37,211,102,0.5); }
+  .ha-close:hover { background:#CDB793 !important; }
+  .ha-cta-ghost:hover { background:#B69B77 !important; color:#4F554B !important; }
+  .ha-gallery-item img { transition: transform .7s cubic-bezier(0.16,1,0.3,1); }
+  .ha-gallery-item:hover img { transform: scale(1.06); }
+  .ha-field:focus { outline:none; border-color:#B69B77 !important; background:rgba(255,255,255,0.06) !important; }
+  @media (max-width: 860px) {
+    .ha-hero-title { font-size: 46px !important; }
+    .ha-nav-links a { white-space: nowrap; }
+    .ha-nav-links { display:none !important; }
+    .ha-two-col { grid-template-columns: 1fr !important; }
+    .ha-models { grid-template-columns: 1fr !important; }
+    .ha-section { padding: 64px 22px !important; }
+    .ha-gallery { grid-template-columns: 1fr 1fr !important; grid-auto-rows: 150px !important; }
+    .ha-gallery-item { grid-column: auto !important; grid-row: auto !important; }
+  }
+</style>
+</helmet>
+
+<div data-screen-label="Hacienda Agave Residencial — Landing" style="font-family:var(--font-sans); color:#4F554B; background:#E0DFD7; overflow-x:hidden;">
+
+  <nav data-nav="" style="position:fixed; top:0; left:0; right:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:18px 40px; background:rgba(47,51,44,0); border-bottom:1px solid transparent; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); transition:background .3s ease, border-color .3s ease;">
+    <a href="#top" style="display:flex; align-items:center; text-decoration:none;">
+      <span style="display:flex; align-items:center; justify-content:center; height:54px; padding:7px 16px; background:#F4F3EE; border:1px solid rgba(182,155,119,0.5); border-radius:12px;"><img src="88da3af4-d7fb-4d7a-8462-79cafe678cac.webp" alt="Hacienda Agave Residencial" style="height:40px; width:auto; display:block;"></span>
+    </a>
+    <div class="ha-nav-links" style="display:flex; align-items:center; gap:26px;">
+      <a class="ha-link" href="#residencial" style="text-decoration:none; color:#FFFFFF; font-size:14px; font-weight:600;">El residencial</a>
+      <a class="ha-link" href="#modelos" style="text-decoration:none; color:#FFFFFF; font-size:14px; font-weight:600;">Modelos</a>
+      <a class="ha-link" href="#galeria" style="text-decoration:none; color:#FFFFFF; font-size:14px; font-weight:600;">Galería</a>
+      <a class="ha-link" href="#amenidades" style="text-decoration:none; color:#FFFFFF; font-size:14px; font-weight:600;">Amenidades</a>
+      <a class="ha-link" href="#ubicacion" style="text-decoration:none; color:#FFFFFF; font-size:14px; font-weight:600;">Ubicación</a>
+      <a class="ha-cta-primary" href="#contacto" style="text-decoration:none; background:#B69B77; color:#4F554B; font-size:13.5px; font-weight:800; letter-spacing:0.01em; padding:11px 22px; border-radius:999px; transition:background .2s ease;">Agendar visita</a>
+    </div>
+  </nav>
+
+  <header id="top" style="position:relative; min-height:100vh; display:flex; align-items:center; overflow:hidden;">
+    <div style="position:absolute; inset:0; z-index:0;">
+      <div style="position:absolute; inset:0; background-image:url(&quot;c435f4ed-8c89-40de-9704-ce74cb9bf4a7.webp&quot;); background-size:cover; background-position:center; animation:ha-kenburns 22s ease-in-out infinite alternate;"></div>
+    </div>
+    <div style="position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, rgba(47,51,44,0.62) 0%, rgba(47,51,44,0.18) 32%, rgba(47,51,44,0.30) 62%, rgba(47,51,44,0.86) 100%);"></div>
+    <div style="position:absolute; inset:0; z-index:1; background:linear-gradient(95deg, rgba(47,51,44,0.55) 0%, rgba(47,51,44,0) 55%);"></div>
+    <div style="position:relative; z-index:2; width:100%; max-width:1280px; margin:0 auto; padding:110px 40px 58px;">
+      <div data-reveal="" style="display:inline-flex; align-items:center; gap:10px; margin-bottom:26px; background:rgba(47,51,44,0.72); border:1px solid rgba(182,155,119,0.45); padding:9px 18px; border-radius:999px; backdrop-filter:blur(5px); -webkit-backdrop-filter:blur(5px); box-shadow:0 6px 20px rgba(0,0,0,0.22);">
+        <span style="width:7px; height:7px; border-radius:50%; background:#B69B77;"></span>
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#E0DFD7;">Residencias de 3 recámaras desde $2.3 MDP</span>
+      </div>
+      <h1 class="ha-hero-title" data-reveal="" data-reveal-delay="90" style="font-family:var(--font-display); font-weight:600; font-size:50px; line-height:1.06; letter-spacing:-0.01em; color:#FFFFFF; margin:0; max-width:17ch; text-shadow:0 2px 30px rgba(0,0,0,0.35);">Deja de rentar y empieza a construir un hogar propio para tu familia</h1>
+      <p data-reveal="" data-reveal-delay="180" style="margin:28px 0 0; max-width:54ch; font-size:19px; line-height:1.6; color:rgba(250,247,240,0.9);">Casas de <strong style="color:#FFFFFF; font-weight:700;">123 m²</strong> en <strong style="font-weight:700; text-decoration:underline; text-transform:uppercase;">Cabecera de Tlajomulco</strong>, dentro de un residencial privado, arbolado y con vigilancia. Dos modelos pensados para que tu familia crezca con calma.</p>
+      <div data-reveal="" data-reveal-delay="260" style="display:flex; flex-wrap:wrap; gap:14px; margin-top:38px;">
+        <a class="ha-cta-primary" href="#contacto" style="text-decoration:none; background:#B69B77; color:#4F554B; font-size:15px; font-weight:800; padding:15px 30px; border-radius:999px; box-shadow:0 12px 32px rgba(182,155,119,0.28); transition:background .2s ease;">Quiero agendar mi visita</a>
+        <a class="ha-cta-ghost" href="#modelos" style="text-decoration:none; border:1.5px solid rgba(255,255,255,0.55); color:#FFFFFF; font-size:15px; font-weight:700; padding:15px 30px; border-radius:999px; transition:all .25s ease;">Conocer los modelos</a>
+      </div>
+    </div>
+    <div style="position:absolute; left:50%; bottom:26px; transform:translateX(-50%); z-index:2; display:flex; flex-direction:column; align-items:center; gap:8px; animation:ha-bob 2.4s ease-in-out infinite;">
+      <span style="font-size:10px; font-weight:700; letter-spacing:0.28em; text-transform:uppercase; color:rgba(250,247,240,0.7);">Descubre</span>
+      <span style="width:1px; height:30px; background:linear-gradient(180deg, #B69B77, transparent);"></span>
+    </div>
+  </header>
+
+  <!-- EL RESIDENCIAL -->
+  <section id="residencial" class="ha-section" style="scroll-margin-top:80px; max-width:1280px; margin:0 auto; padding:118px 40px;">
+    <div class="ha-two-col" style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:72px; align-items:center;">
+      <div data-reveal="">
+        <div style="display:inline-flex; align-items:center; gap:12px; margin-bottom:22px;">
+          <span style="height:1px; width:34px; background:#B69B77;"></span>
+          <span style="font-size:12px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:#8A7253;">El residencial</span>
+        </div>
+        <h2 style="font-family:var(--font-display); font-weight:500; font-size:46px; line-height:1.1; letter-spacing:-0.01em; color:#3E443B; margin:0 0 22px; max-width:16ch;">Un entorno privado, arbolado y seguro.</h2>
+        <p style="font-size:18px; line-height:1.65; color:#4F554B; max-width:50ch;">Hacienda Agave es un coto cerrado en <strong style="color:#3E443B;">Constitución 300</strong>, con acceso controlado y andadores que invitan a caminar bajo la sombra. Cada detalle está pensado para que vuelvas a casa y sientas que el ritmo, por fin, baja.</p>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px 28px; margin-top:36px; max-width:520px;">
+          <div style="display:flex; gap:13px; align-items:flex-start;">
+            <span style="flex:none; margin-top:4px; width:8px; height:8px; border-radius:50%; background:#B69B77;"></span>
+            <div><div style="font-weight:700; font-size:15.5px; color:#3E443B;">Acceso controlado</div><div style="font-size:13.5px; color:#6E7468; margin-top:2px;">Caseta con vigilancia las 24 horas.</div></div>
+          </div>
+          <div style="display:flex; gap:13px; align-items:flex-start;">
+            <span style="flex:none; margin-top:4px; width:8px; height:8px; border-radius:50%; background:#B69B77;"></span>
+            <div><div style="font-weight:700; font-size:15.5px; color:#3E443B;">Jardín central</div><div style="font-size:13.5px; color:#6E7468; margin-top:2px;">Fuente y áreas verdes al centro del coto.</div></div>
+          </div>
+          <div style="display:flex; gap:13px; align-items:flex-start;">
+            <span style="flex:none; margin-top:4px; width:8px; height:8px; border-radius:50%; background:#B69B77;"></span>
+            <div><div style="font-weight:700; font-size:15.5px; color:#3E443B;">Andadores con sombra</div><div style="font-size:13.5px; color:#6E7468; margin-top:2px;">Árboles maduros y bancas para convivir.</div></div>
+          </div>
+          <div style="display:flex; gap:13px; align-items:flex-start;">
+            <span style="flex:none; margin-top:4px; width:8px; height:8px; border-radius:50%; background:#B69B77;"></span>
+            <div><div style="font-weight:700; font-size:15.5px; color:#3E443B;">Listas para habitar</div><div style="font-size:13.5px; color:#6E7468; margin-top:2px;">Entrega con acabados y cocina integral.</div></div>
+          </div>
+        </div>
+      </div>
+      <div data-reveal="" data-reveal-delay="120" style="position:relative;">
+        <div style="overflow:hidden; border-radius:8px; box-shadow:0 18px 36px rgba(47,51,44,0.18);">
+          <img loading="lazy" src="cf1306eb-870d-459e-b37d-b639a4594fc2.webp" alt="Acceso Hacienda Agave Residencial" style="display:block; width:100%; height:560px; object-fit:cover;">
+        </div>
+        <div style="position:absolute; left:-22px; bottom:-22px; background:#F4F3EE; padding:15px 20px; border-radius:8px; box-shadow:0 16px 34px rgba(47,51,44,0.22); border:1px solid rgba(182,155,119,0.45); display:flex; align-items:center; gap:14px;">
+          <img loading="lazy" src="066ffba5-f9eb-4cf7-bf53-46e530793bf2.webp" alt="Hacienda Agave" style="height:44px; width:auto; display:block;">
+          <div style="border-left:1px solid rgba(47,51,44,0.14); padding-left:14px;">
+            <div style="font-family:var(--font-display); font-size:21px; font-weight:600; color:#3E443B; line-height:1;">Hacienda Agave</div>
+            <div style="font-size:10px; font-weight:700; letter-spacing:0.2em; margin-top:5px; color:#8A7253;">CONSTITUCIÓN 300</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section style="background:#4F554B; border-top:1px solid rgba(255,255,255,0.1); border-bottom:1px solid rgba(255,255,255,0.1);">
+    <div style="max-width:1280px; margin:0 auto; padding:64px 40px; display:grid; grid-template-columns:repeat(4,1fr); gap:32px;" id="ha-stats-grid">
+      <div data-reveal="" style="text-align:center;">
+        <div style="font-family:var(--font-display); font-weight:600; font-size:58px; line-height:1; color:#CDB793;"><span data-count="123" data-suffix=" m²">0</span></div>
+        <div style="font-size:13px; font-weight:600; letter-spacing:0.04em; color:rgba(250,247,240,0.8); margin-top:10px;">de construcción</div>
+      </div>
+      <div data-reveal="" data-reveal-delay="80" style="text-align:center; border-left:1px solid rgba(255,255,255,0.12);">
+        <div style="font-family:var(--font-display); font-weight:600; font-size:58px; line-height:1; color:#CDB793;"><span data-count="3">0</span></div>
+        <div style="font-size:13px; font-weight:600; letter-spacing:0.04em; color:rgba(250,247,240,0.8); margin-top:10px;">recámaras por casa</div>
+      </div>
+      <div data-reveal="" data-reveal-delay="160" style="text-align:center; border-left:1px solid rgba(255,255,255,0.12);">
+        <div style="font-family:var(--font-display); font-weight:600; font-size:58px; line-height:1; color:#CDB793;"><span data-count="2">0</span></div>
+        <div style="font-size:13px; font-weight:600; letter-spacing:0.04em; color:rgba(250,247,240,0.8); margin-top:10px;">modelos disponibles</div>
+      </div>
+      <div data-reveal="" data-reveal-delay="240" style="text-align:center; border-left:1px solid rgba(255,255,255,0.12);">
+        <div style="font-family:var(--font-display); font-weight:600; font-size:58px; line-height:1; color:#CDB793;"><span data-count="24" data-suffix="/7">0</span></div>
+        <div style="font-size:13px; font-weight:600; letter-spacing:0.04em; color:rgba(250,247,240,0.8); margin-top:10px;">vigilancia privada</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO / RECORRIDO -->
+  <section class="ha-section" style="background:#4F554B; padding:108px 40px;">
+    <div style="max-width:1180px; margin:0 auto;">
+      <div data-reveal="" style="text-align:center; margin-bottom:48px;">
+        <div style="display:inline-flex; align-items:center; gap:12px; margin-bottom:18px;">
+          <span style="height:1px; width:28px; background:#B69B77;"></span>
+          <span style="font-size:12px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:#CDB793;">Recorrido</span>
+          <span style="height:1px; width:28px; background:#B69B77;"></span>
+        </div>
+        <h2 style="font-family:var(--font-display); font-weight:500; font-size:46px; line-height:1.1; color:#FFFFFF; margin:0;">Camina la casa antes de visitarla.</h2>
+        <p style="font-size:17px; line-height:1.6; color:rgba(250,247,240,0.7); max-width:52ch; margin:16px auto 0;">Un recorrido real por los espacios y acabados — los textos aparecen conforme avanza el video.</p>
+      </div>
+      <div id="ha-tour-grid" class="ha-two-col" style="display:grid; grid-template-columns:0.82fr 1.18fr; gap:56px; align-items:center; max-width:1040px; margin:0 auto;">
+        <div data-reveal="" style="position:relative; width:100%; max-width:330px; margin:0 auto; aspect-ratio:0.62; border-radius:20px; overflow:hidden; box-shadow:0 30px 70px rgba(0,0,0,0.5); border:1px solid rgba(182,155,119,0.4); background:#3E443B;">
+          <video data-tour="" playsinline="" loop="" autoplay="" preload="metadata" style="position:absolute; top:0; left:0; width:100%; height:auto; display:block;">
+            <source src="659b7066-03f2-434a-90c0-1797f0e5a581.mp4"            type="video/mp4">
+          </video>
+          <button data-sound="" aria-label="Activar sonido" style="position:absolute; bottom:12px; right:12px; z-index:2; width:40px; height:40px; border-radius:50%; border:1px solid rgba(255,255,255,0.4); background:rgba(47,51,44,0.55); backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px); display:flex; align-items:center; justify-content:center; cursor:pointer;"></button>            <div id="ha-overlay-title" style="font-weight:800; font-size:17px; color:#FFFFFF; line-height:1.2;">Sala</div>
+            <div id="ha-overlay-desc" style="font-size:13px; line-height:1.5; color:rgba(250,247,240,0.80); margin-top:3px;">Espacios amplios y luminosos para convivir en familia.</div>
+          </div>
+        <div style="display:flex; flex-direction:column; gap:16px;">
+          <div data-cue="" data-cue-t="0.3" style="opacity:0; transform:translateX(20px); transition:opacity .6s cubic-bezier(0.16,1,0.3,1), transform .6s cubic-bezier(0.16,1,0.3,1), border-color .4s ease, background .4s ease; display:flex; gap:16px; align-items:flex-start; padding:18px 22px; border-radius:12px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.03);">
+            <span data-cue-num="" style="font-family:var(--font-display); font-size:21px; font-weight:600; color:#CDB793; min-width:30px;">01</span>
+            <div><div style="font-weight:800; font-size:18px; color:#FFFFFF;">Sala</div><div style="font-size:14px; line-height:1.55; color:rgba(250,247,240,0.72); margin-top:4px;">Espacios amplios y luminosos para convivir en familia.</div></div>
+          </div>
+          <div data-cue="" data-cue-t="8.5" style="opacity:0; transform:translateX(20px); transition:opacity .6s cubic-bezier(0.16,1,0.3,1), transform .6s cubic-bezier(0.16,1,0.3,1), border-color .4s ease, background .4s ease; display:flex; gap:16px; align-items:flex-start; padding:18px 22px; border-radius:12px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.03);">
+            <span data-cue-num="" style="font-family:var(--font-display); font-size:21px; font-weight:600; color:#CDB793; min-width:30px;">02</span>
+            <div><div style="font-weight:800; font-size:18px; color:#FFFFFF;">Cocina integral</div><div style="font-size:14px; line-height:1.55; color:rgba(250,247,240,0.72); margin-top:4px;">Equipada y con barra, lista para estrenar.</div></div>
+          </div>
+          <div data-cue="" data-cue-t="17.5" style="opacity:0; transform:translateX(20px); transition:opacity .6s cubic-bezier(0.16,1,0.3,1), transform .6s cubic-bezier(0.16,1,0.3,1), border-color .4s ease, background .4s ease; display:flex; gap:16px; align-items:flex-start; padding:18px 22px; border-radius:12px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.03);">
+            <span data-cue-num="" style="font-family:var(--font-display); font-size:21px; font-weight:600; color:#CDB793; min-width:30px;">03</span>
+            <div><div style="font-weight:800; font-size:18px; color:#FFFFFF;">Recámaras</div><div style="font-size:14px; line-height:1.55; color:rgba(250,247,240,0.72); margin-top:4px;">Distribución cómoda y privada en planta alta.</div></div>
+          </div>
+          <div data-cue="" data-cue-t="26.5" style="opacity:0; transform:translateX(20px); transition:opacity .6s cubic-bezier(0.16,1,0.3,1), transform .6s cubic-bezier(0.16,1,0.3,1), border-color .4s ease, background .4s ease; display:flex; gap:16px; align-items:flex-start; padding:18px 22px; border-radius:12px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.03);">
+            <span data-cue-num="" style="font-family:var(--font-display); font-size:21px; font-weight:600; color:#CDB793; min-width:30px;">04</span>
+            <div><div style="font-weight:800; font-size:18px; color:#FFFFFF;">Recámara principal</div><div style="font-size:14px; line-height:1.55; color:rgba(250,247,240,0.72); margin-top:4px;">Tu espacio para descansar, con mucha luz natural.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODELOS -->
+  <section id="modelos" class="ha-section" style="scroll-margin-top:80px; background:#FFFFFF; padding:118px 40px;">
+    <div style="max-width:1280px; margin:0 auto;">
+      <div data-reveal="" style="max-width:640px; margin:0 auto 58px; text-align:center;">
+        <div style="display:inline-flex; align-items:center; gap:12px; margin-bottom:18px;">
+          <span style="height:1px; width:28px; background:#B69B77;"></span>
+          <span style="font-size:12px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:#8A7253;">Modelos</span>
+          <span style="height:1px; width:28px; background:#B69B77;"></span>
+        </div>
+        <h2 style="font-family:var(--font-display); font-weight:500; font-size:46px; line-height:1.1; color:#3E443B; margin:0;">Dos casas, la misma calma.</h2>
+        <p style="font-size:17px; line-height:1.6; color:#4F554B; margin:16px 0 0;">Misma superficie de 123 m², distribución a tu medida. Elige el modelo que va con tu familia.</p>
+      </div>
+
+      <div data-reveal="" style="max-width:780px; margin:0 auto 56px; background:#FFFFFF; border:1px solid rgba(182,155,119,0.4); border-radius:14px; padding:26px 32px; box-shadow:0 12px 34px rgba(47,51,44,0.07);">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:16px;">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span style="width:9px; height:9px; border-radius:50%; background:#B69B77; box-shadow:0 0 0 4px rgba(182,155,119,0.22);"></span>
+            <span style="font-size:15px; font-weight:800; letter-spacing:0.01em; color:#3E443B;">Última etapa · disponibilidad limitada</span>
+          </div>
+          <div style="font-size:14px; font-weight:700; color:#8A7253;"><span data-count="7">0</span> de <span data-count="44">0</span> casas disponibles</div>
+        </div>
+        <div style="position:relative; height:12px; border-radius:999px; background:#E0DFD7; overflow:hidden;">
+          <div data-bar="" data-bar-pct="84" style="position:absolute; left:0; top:0; bottom:0; width:0; background:linear-gradient(90deg,#B69B77,#9C8362); border-radius:999px; transition:width 1.5s cubic-bezier(0.16,1,0.3,1);"></div>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-top:10px;">
+          <span style="font-size:12.5px; font-weight:600; color:#6E7468;">37 casas ya colocadas</span>
+          <span style="font-size:12.5px; font-weight:800; color:#B69B77;">Solo quedan 7</span>
+        </div>
+      </div>
+
+      <div class="ha-models" style="display:grid; grid-template-columns:1fr 1fr; gap:40px;">
+
+        <!-- DALIA -->
+        <div data-reveal="" style="background:#FFFFFF; border:1px solid rgba(47,51,44,0.07); border-radius:10px; overflow:hidden; box-shadow:0 4px 12px rgba(47,51,44,0.06);">
+          <div style="height:5px; background:#B69B77;"></div>
+          <div style="padding:30px 34px 0; display:flex; align-items:flex-end; justify-content:space-between;">
+            <div>
+              <div style="font-size:11px; font-weight:700; letter-spacing:0.24em; text-transform:uppercase; color:#B69B77;">Modelo</div>
+              <div style="font-family:var(--font-display); font-weight:600; font-size:42px; line-height:1; color:#3E443B; margin-top:4px;">Casa Dalia</div>
+            </div>
+            <div style="text-align:right;"><div style="font-family:var(--font-display); font-size:30px; font-weight:600; color:#B69B77; line-height:1;">123</div><div style="font-size:11px; font-weight:700; letter-spacing:0.1em; color:#6E7468;">M² CONST.</div></div>
+          </div>
+          <div style="padding:18px 24px; background:#E0DFD7;">
+            <img loading="lazy" src="7d6f38a1-91e0-4607-9741-d4bb3bdf7c19.webp" alt="Plano Casa Dalia — planta baja y alta" style="display:block; width:100%; height:auto; border-radius:4px;">
+          </div>
+          <div style="padding:24px 34px 34px;">
+            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px;">
+              <span style="font-size:13px; font-weight:600; color:#4F554B; background:#E0DFD7; border:1px solid rgba(47,51,44,0.07); padding:7px 14px; border-radius:999px;">3 recámaras</span>
+              <span style="font-size:13px; font-weight:600; color:#4F554B; background:#E0DFD7; border:1px solid rgba(47,51,44,0.07); padding:7px 14px; border-radius:999px;">2.5 baños</span>
+              <span style="font-size:13px; font-weight:600; color:#4F554B; background:#E0DFD7; border:1px solid rgba(47,51,44,0.07); padding:7px 14px; border-radius:999px;">2 autos</span>
+              <span style="font-size:13px; font-weight:600; color:#4F554B; background:#E0DFD7; border:1px solid rgba(47,51,44,0.07); padding:7px 14px; border-radius:999px;">2 niveles</span>
+            </div>
+            <a class="ha-cta-primary" href="#contacto" style="display:block; text-align:center; text-decoration:none; background:#B69B77; color:#4F554B; font-size:14.5px; font-weight:800; padding:14px; border-radius:999px; transition:background .2s ease;">Quiero información de Dalia</a>
+          </div>
+        </div>
+
+        <!-- HORTENSIA -->
+        <div data-reveal="" data-reveal-delay="120" style="background:#FFFFFF; border:1px solid rgba(47,51,44,0.07); border-radius:10px; overflow:hidden; box-shadow:0 4px 12px rgba(47,51,44,0.06);">
+          <div style="height:5px; background:#939F90;"></div>
+          <div style="padding:30px 34px 0; display:flex; align-items:flex-end; justify-content:space-between;">
+            <div>
+              <div style="font-size:11px; font-weight:700; letter-spacing:0.24em; text-transform:uppercase; color:#939F90;">Modelo</div>
+              <div style="font-family:var(--font-display); font-weight:600; font-size:42px; line-height:1; color:#3E443B; margin-top:4px;">Casa Hortensia</div>
+            </div>
+            <div style="text-align:right;"><div style="font-family:var(--font-display); font-size:30px; font-weight:600; color:#939F90; line-height:1;">123</div><div style="font-size:11px; font-weight:700; letter-spacing:0.1em; color:#6E7468;">M² CONST.</div></div>
+          </div>
+          <div style="padding:18px 24px; background:#E0DFD7;">
+            <img loading="lazy" src="bdd5bda5-26ff-41dd-b281-b5a2bdda55fa.webp" alt="Plano Casa Hortensia — planta baja y alta" style="display:block; width:100%; height:auto; border-radius:4px;">
+          </div>
+          <div style="padding:24px 34px 34px;">
+            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px;">
+              <span style="font-size:13px; font-weight:600; color:#4F554B; background:#E0DFD7; border:1px solid rgba(47,51,44,0.07); padding:7px 14px; border-radius:999px;">3 recámaras</span>
+              <span style="font-size:13px; font-weight:600; color:#4F554B; background:#E0DFD7; border:1px solid rgba(47,51,44,0.07); padding:7px 14px; border-radius:999px;">2.5 baños</span>
+              <span style="font-size:13px; font-weight:600; color:#4F554B; background:#E0DFD7; border:1px solid rgba(47,51,44,0.07); padding:7px 14px; border-radius:999px;">2 autos</span>
+              <span style="font-size:13px; font-weight:600; color:#4F554B; background:#E0DFD7; border:1px solid rgba(47,51,44,0.07); padding:7px 14px; border-radius:999px;">Cocina abierta</span>
+            </div>
+            <a class="ha-cta-primary" href="#contacto" style="display:block; text-align:center; text-decoration:none; background:#B69B77; color:#4F554B; font-size:14.5px; font-weight:800; padding:14px; border-radius:999px; transition:background .2s ease;">Quiero información de Hortensia</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria" class="ha-section" style="scroll-margin-top:80px; background:#E0DFD7; padding:118px 40px;">
+    <div style="max-width:1280px; margin:0 auto;">
+      <div data-reveal="" style="display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-bottom:42px;">
+        <div>
+          <div style="display:inline-flex; align-items:center; gap:12px; margin-bottom:16px;">
+            <span style="height:1px; width:28px; background:#B69B77;"></span>
+            <span style="font-size:12px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:#8A7253;">Galería</span>
+          </div>
+          <h2 style="font-family:var(--font-display); font-weight:500; font-size:46px; line-height:1.1; color:#3E443B; margin:0; max-width:18ch;">Espacios luminosos, terminados con cuidado.</h2>
+        </div>
+        <p style="font-size:15px; line-height:1.6; color:#6E7468; max-width:34ch; margin:0;">Cocina integral, recámaras amplias y un roof garden para respirar. Así se ve por dentro.</p>
+      </div>
+
+      <div class="ha-gallery" data-reveal="" style="display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:215px; gap:14px;">
+        <div class="ha-gallery-item" style="position:relative; overflow:hidden; border-radius:8px; grid-column:1/3; grid-row:1/3;">
+          <img loading="lazy" src="c38aefad-3681-49e0-85b6-18dc4b7e4033.webp" alt="Sala" style="width:100%; height:100%; object-fit:cover; display:block;">
+          <div style="position:absolute; inset:0; background:linear-gradient(180deg, transparent 55%, rgba(47,51,44,0.6)); display:flex; align-items:flex-end; padding:18px;"><span style="font-size:13px; font-weight:700; letter-spacing:0.06em; color:#FFFFFF;">Sala</span></div>
+        </div>
+        <div class="ha-gallery-item" style="position:relative; overflow:hidden; border-radius:8px; grid-column:3/4; grid-row:1/2;">
+          <img loading="lazy" src="406ac9ab-c468-448d-b7c7-170be1d6f337.webp" alt="Cocina" style="width:100%; height:100%; object-fit:cover; display:block;">
+          <div style="position:absolute; inset:0; background:linear-gradient(180deg, transparent 50%, rgba(47,51,44,0.6)); display:flex; align-items:flex-end; padding:16px;"><span style="font-size:12.5px; font-weight:700; color:#FFFFFF;">Cocina con barra</span></div>
+        </div>
+        <div class="ha-gallery-item" style="position:relative; overflow:hidden; border-radius:8px; grid-column:4/5; grid-row:1/2;">
+          <img loading="lazy" src="6bd10322-52e8-42ed-b8b1-3403d3f15cad.webp" alt="Comedor" style="width:100%; height:100%; object-fit:cover; display:block;">
+          <div style="position:absolute; inset:0; background:linear-gradient(180deg, transparent 50%, rgba(47,51,44,0.6)); display:flex; align-items:flex-end; padding:16px;"><span style="font-size:12.5px; font-weight:700; color:#FFFFFF;">Comedor</span></div>
+        </div>
+        <div class="ha-gallery-item" style="position:relative; overflow:hidden; border-radius:8px; grid-column:3/5; grid-row:2/3;">
+          <img loading="lazy" src="0cd4553a-fb65-461d-a559-f0628bcd82bc.webp" alt="Recámara principal" style="width:100%; height:100%; object-fit:cover; display:block;">
+          <div style="position:absolute; inset:0; background:linear-gradient(180deg, transparent 55%, rgba(47,51,44,0.6)); display:flex; align-items:flex-end; padding:18px;"><span style="font-size:13px; font-weight:700; color:#FFFFFF;">Recámara principal</span></div>
+        </div>
+        <div class="ha-gallery-item" style="position:relative; overflow:hidden; border-radius:8px; grid-column:1/3; grid-row:3/4;">
+          <img loading="lazy" src="506bbf7a-6ab3-43c7-b09e-f7c606ebb509.webp" alt="Roof garden" style="width:100%; height:100%; object-fit:cover; display:block;">
+          <div style="position:absolute; inset:0; background:linear-gradient(180deg, transparent 55%, rgba(47,51,44,0.6)); display:flex; align-items:flex-end; padding:18px;"><span style="font-size:13px; font-weight:700; color:#FFFFFF;">Roof garden</span></div>
+        </div>
+        <div class="ha-gallery-item" style="position:relative; overflow:hidden; border-radius:8px; grid-column:3/4; grid-row:3/4;">
+          <img loading="lazy" src="c11aac0a-bfe4-4608-9b88-3f9b4d863a9e.webp" alt="Cocina abierta" style="width:100%; height:100%; object-fit:cover; display:block;">
+          <div style="position:absolute; inset:0; background:linear-gradient(180deg, transparent 50%, rgba(47,51,44,0.6)); display:flex; align-items:flex-end; padding:16px;"><span style="font-size:12.5px; font-weight:700; color:#FFFFFF;">Cocina abierta</span></div>
+        </div>
+        <div class="ha-gallery-item" style="position:relative; overflow:hidden; border-radius:8px; grid-column:4/5; grid-row:3/4;">
+          <img loading="lazy" src="ff65904d-3c9a-481d-9bae-b9d38be58a0e.webp" alt="Recámaras secundarias" style="width:100%; height:100%; object-fit:cover; display:block;">
+          <div style="position:absolute; inset:0; background:linear-gradient(180deg, transparent 50%, rgba(47,51,44,0.6)); display:flex; align-items:flex-end; padding:16px;"><span style="font-size:12.5px; font-weight:700; color:#FFFFFF;">Recámaras</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMENIDADES -->
+  <section id="amenidades" class="ha-section" style="scroll-margin-top:80px; background:#4F554B; padding:118px 40px;">
+    <div style="max-width:1280px; margin:0 auto;">
+      <div class="ha-two-col" style="display:grid; grid-template-columns:0.95fr 1.05fr; gap:72px; align-items:center;">
+        <div data-reveal="" style="overflow:hidden; border-radius:8px; box-shadow:0 18px 36px rgba(0,0,0,0.5); border:1px solid rgba(182,155,119,0.3);">
+          <img loading="lazy" src="c8ef4030-dfdf-454f-9102-a9a1f4b4b076.webp" alt="Jardín central con fuente" style="display:block; width:100%; height:560px; object-fit:cover;">
+        </div>
+        <div data-reveal="" data-reveal-delay="120">
+          <div style="display:inline-flex; align-items:center; gap:12px; margin-bottom:22px;">
+            <span style="height:1px; width:34px; background:#B69B77;"></span>
+            <span style="font-size:12px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:#CDB793;">Amenidades</span>
+          </div>
+          <h2 style="font-family:var(--font-display); font-weight:500; font-size:46px; line-height:1.1; color:#FFFFFF; margin:0 0 30px; max-width:16ch;">El residencial también es tu patio.</h2>
+          <div style="display:grid; gap:2px;">
+            <div style="display:flex; gap:18px; align-items:flex-start; padding:18px 0; border-top:1px solid rgba(255,255,255,0.12);">
+              <span style="font-family:var(--font-display); font-size:18px; font-weight:600; color:#CDB793; min-width:32px;">01</span>
+              <div><div style="font-weight:700; font-size:16.5px; color:#FFFFFF;">Jardín central con fuente</div><div style="font-size:14px; color:rgba(250,247,240,0.65); margin-top:3px;">Un punto de encuentro al centro del coto, rodeado de áreas verdes.</div></div>
+            </div>
+            <div style="display:flex; gap:18px; align-items:flex-start; padding:18px 0; border-top:1px solid rgba(255,255,255,0.12);">
+              <span style="font-family:var(--font-display); font-size:18px; font-weight:600; color:#CDB793; min-width:32px;">02</span>
+              <div><div style="font-weight:700; font-size:16.5px; color:#FFFFFF;">Andadores arbolados</div><div style="font-size:14px; color:rgba(250,247,240,0.65); margin-top:3px;">Caminos con sombra y bancas para caminar tranquilo.</div></div>
+            </div>
+            <div style="display:flex; gap:18px; align-items:flex-start; padding:18px 0; border-top:1px solid rgba(255,255,255,0.12);">
+              <span style="font-family:var(--font-display); font-size:18px; font-weight:600; color:#CDB793; min-width:32px;">03</span>
+              <div><div style="font-weight:700; font-size:16.5px; color:#FFFFFF;">Acceso controlado 24/7</div><div style="font-size:14px; color:rgba(250,247,240,0.65); margin-top:3px;">Caseta de vigilancia y entrada privada para residentes.</div></div>
+            </div>
+            <div style="display:flex; gap:18px; align-items:flex-start; padding:18px 0; border-top:1px solid rgba(255,255,255,0.12); border-bottom:1px solid rgba(255,255,255,0.12);">
+              <span style="font-family:var(--font-display); font-size:18px; font-weight:600; color:#CDB793; min-width:32px;">04</span>
+              <div><div style="font-weight:700; font-size:16.5px; color:#FFFFFF;">Roof garden privado</div><div style="font-size:14px; color:rgba(250,247,240,0.65); margin-top:3px;">Cada casa con su terraza para asolearte o convivir.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- UBICACION -->
+  <section id="ubicacion" class="ha-section" style="scroll-margin-top:80px; background:#FFFFFF; padding:118px 40px;">
+    <div style="max-width:1280px; margin:0 auto;">
+      <div class="ha-two-col" style="display:grid; grid-template-columns:0.9fr 1.1fr; gap:64px; align-items:center;">
+        <div>
+          <div data-reveal="" style="display:inline-flex; align-items:center; gap:12px; margin-bottom:18px;">
+            <span style="height:1px; width:34px; background:#B69B77;"></span>
+            <span style="font-size:12px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:#8A7253;">Ubicación privilegiada</span>
+          </div>
+          <h2 data-reveal="" data-reveal-delay="60" style="font-family:var(--font-display); font-weight:600; font-size:50px; line-height:1.04; color:#3E443B; margin:0;">Todo lo que necesitas,</h2>
+          <div data-reveal="" data-reveal-delay="130" style="font-family:var(--font-display); font-style:italic; font-weight:500; font-size:46px; line-height:1.05; color:#939F90; margin:2px 0 22px;">cerca de ti</div>
+          <p data-reveal="" data-reveal-delay="180" style="font-size:17px; line-height:1.65; color:#4F554B; max-width:46ch; margin:0 0 34px;">Hacienda Agave Residencial se encuentra en una zona de crecimiento y alta plusvalía en <strong style="color:#3E443B;">Tlajomulco de Zúñiga</strong>, rodeado de servicios, colegios, hospitales y plazas comerciales.</p>
+
+          <div style="display:flex; flex-direction:column; gap:20px;">
+            <div data-reveal="" data-reveal-delay="40" style="display:flex; gap:16px; align-items:flex-start;">
+              <span style="flex:none; display:flex; align-items:center; justify-content:center; width:46px; height:46px; border-radius:50%; background:#E0DFD7;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4F554B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l1.6-4.4A2 2 0 0 1 8.5 7h7a2 2 0 0 1 1.9 1.6L19 13"></path><path d="M4 13h16v4h-2v-1H6v1H4z"></path><circle cx="7.5" cy="15.5" r=".7"></circle><circle cx="16.5" cy="15.5" r=".7"></circle></svg></span>
+              <div><div style="font-weight:800; font-size:16px; color:#3E443B;">Conectividad</div><div style="font-size:13.5px; line-height:1.5; color:#6E7468; margin-top:3px; max-width:38ch;">Acceso rápido a Av. Concepción Ote. y Av. López Mateos Sur.</div></div>
+            </div>
+            <div data-reveal="" data-reveal-delay="110" style="display:flex; gap:16px; align-items:flex-start;">
+              <span style="flex:none; display:flex; align-items:center; justify-content:center; width:46px; height:46px; border-radius:50%; background:#E0DFD7;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4F554B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2 9l10 5 10-5z"></path><path d="M6 11.5V16c0 1.2 2.7 2.5 6 2.5s6-1.3 6-2.5v-4.5"></path></svg></span>
+              <div><div style="font-weight:800; font-size:16px; color:#3E443B;">Educación</div><div style="font-size:13.5px; line-height:1.5; color:#6E7468; margin-top:3px; max-width:38ch;">Colegios y universidades de prestigio a pocos minutos.</div></div>
+            </div>
+            <div data-reveal="" data-reveal-delay="180" style="display:flex; gap:16px; align-items:flex-start;">
+              <span style="flex:none; display:flex; align-items:center; justify-content:center; width:46px; height:46px; border-radius:50%; background:#E0DFD7;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4F554B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8M8 12h8"></path></svg></span>
+              <div><div style="font-weight:800; font-size:16px; color:#3E443B;">Salud</div><div style="font-size:13.5px; line-height:1.5; color:#6E7468; margin-top:3px; max-width:38ch;">Hospitales y clínicas cercanas para tu tranquilidad.</div></div>
+            </div>
+            <div data-reveal="" data-reveal-delay="250" style="display:flex; gap:16px; align-items:flex-start;">
+              <span style="flex:none; display:flex; align-items:center; justify-content:center; width:46px; height:46px; border-radius:50%; background:#E0DFD7;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4F554B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg></span>
+              <div><div style="font-weight:800; font-size:16px; color:#3E443B;">Comodidad</div><div style="font-size:13.5px; line-height:1.5; color:#6E7468; margin-top:3px; max-width:38ch;">Plazas comerciales, supermercados y servicios a tu alcance.</div></div>
+            </div>
+          </div>
+
+          <div data-reveal="" style="margin-top:32px; display:flex; align-items:center; gap:16px; background:rgba(182,155,119,0.16); border:1px solid rgba(182,155,119,0.45); border-radius:12px; padding:18px 22px;">
+            <span style="flex:none; display:flex; align-items:center; justify-content:center; width:42px; height:42px; border-radius:50%; background:#FFFFFF;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B69B77" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.2-6-10a6 6 0 0 1 12 0c0 4.8-6 10-6 10z"></path><circle cx="12" cy="11" r="2.2"></circle></svg></span>
+            <div><div style="font-size:15.5px; font-weight:800; line-height:1.3; color:#3E443B;">A menos de 100 m de la Estación 4 del Tren Ligero.</div><div style="font-size:13px; font-weight:600; line-height:1.4; color:#6E7468; margin-top:3px;">Vive en una zona conectada y en constante desarrollo.</div></div>
+          </div>
+        </div>
+
+        <div data-reveal="" data-reveal-delay="120" style="position:relative; border-radius:14px; overflow:hidden; box-shadow:0 24px 54px rgba(47,51,44,0.20); border:1px solid rgba(47,51,44,0.06);">
+          <img loading="lazy" src="8fbd0301-c080-419d-98ff-da469bb8997e.webp" alt="Mapa de ubicación — Hacienda Agave Residencial, Tlajomulco de Zúñiga" style="display:block; width:100%; height:auto;">
+          <span style="position:absolute; left:50%; top:45.5%; width:30px; height:30px; margin:-15px 0 0 -15px; border-radius:50%; background:rgba(182,155,119,0.45); animation:ha-pulse 2.6s ease-out infinite;"></span>
+        </div>
+      </div>
+
+      <!-- TIME STRIP -->
+      <div id="ha-time-strip" data-reveal="" style="margin-top:54px; display:grid; grid-template-columns:repeat(5,1fr); gap:6px; background:#FFFFFF; border:1px solid rgba(47,51,44,0.08); border-radius:16px; padding:30px 18px; box-shadow:0 12px 34px rgba(47,51,44,0.07);">
+        <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:9px; padding:0 10px;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B69B77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l1.6-4.4A2 2 0 0 1 8.5 7h7a2 2 0 0 1 1.9 1.6L19 13"></path><path d="M4 13h16v4h-2v-1H6v1H4z"></path><circle cx="7.5" cy="15.5" r=".7"></circle><circle cx="16.5" cy="15.5" r=".7"></circle></svg>
+          <div style="font-family:var(--font-display); font-weight:600; font-size:30px; color:#3E443B; line-height:1;"><span data-count="5" data-suffix=" min">0</span></div>
+          <div style="font-size:12.5px; line-height:1.4; color:#6E7468;">Av. López Mateos Sur</div>
+        </div>
+        <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:9px; padding:0 10px; border-left:1px solid rgba(47,51,44,0.08);">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B69B77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg>
+          <div style="font-family:var(--font-display); font-weight:600; font-size:30px; color:#3E443B; line-height:1;"><span data-count="6" data-suffix=" min">0</span></div>
+          <div style="font-size:12.5px; line-height:1.4; color:#6E7468;">Plazas y supermercados</div>
+        </div>
+        <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:9px; padding:0 10px; border-left:1px solid rgba(47,51,44,0.08);">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B69B77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2 9l10 5 10-5z"></path><path d="M6 11.5V16c0 1.2 2.7 2.5 6 2.5s6-1.3 6-2.5v-4.5"></path></svg>
+          <div style="font-family:var(--font-display); font-weight:600; font-size:30px; color:#3E443B; line-height:1;"><span data-count="8" data-suffix=" min">0</span></div>
+          <div style="font-size:12.5px; line-height:1.4; color:#6E7468;">Colegios de prestigio</div>
+        </div>
+        <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:9px; padding:0 10px; border-left:1px solid rgba(47,51,44,0.08);">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B69B77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8M8 12h8"></path></svg>
+          <div style="font-family:var(--font-display); font-weight:600; font-size:30px; color:#3E443B; line-height:1;"><span data-count="10" data-suffix=" min">0</span></div>
+          <div style="font-size:12.5px; line-height:1.4; color:#6E7468;">Hospitales y clínicas</div>
+        </div>
+        <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:9px; padding:0 10px; border-left:1px solid rgba(47,51,44,0.08);">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B69B77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-6"></path><path d="M12 16c-3.3 0-5.5-2.2-5.5-5.5A5.5 5.5 0 0 1 12 5a5.5 5.5 0 0 1 5.5 5.5C17.5 13.8 15.3 16 12 16z"></path></svg>
+          <div style="font-family:var(--font-display); font-weight:600; font-size:24px; color:#939F90; line-height:1.05; margin-top:2px;">Zona de alta<br>plusvalía</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="ha-section" style="scroll-margin-top:80px; background:#E0DFD7; padding:118px 40px;">
+    <div class="ha-two-col" style="max-width:1180px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center;">
+      <div data-reveal="">
+        <div style="display:inline-flex; align-items:center; gap:12px; margin-bottom:20px;">
+          <span style="height:1px; width:34px; background:#B69B77;"></span>
+          <span style="font-size:12px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:#8A7253;">Contacto</span>
+        </div>
+        <h2 style="font-family:var(--font-display); font-weight:500; font-size:52px; line-height:1.06; color:#3E443B; margin:0 0 20px; max-width:14ch;">Es momento de venir a conocerla.</h2>
+        <p style="font-size:18px; line-height:1.65; color:#4F554B; max-width:46ch;">Déjanos tus datos y un asesor te contacta para agendar tu visita sin compromiso. Tú eliges el día.</p>
+        <div style="display:flex; flex-direction:column; gap:16px; margin-top:36px;">
+          <div style="display:flex; align-items:center; gap:14px;"><span style="width:8px;height:8px;border-radius:50%;background:#B69B77;flex:none;"></span><span style="font-size:15.5px; color:#3E443B; font-weight:600;">Constitución 300, Tlajomulco de Zúñiga, Jal.</span></div>
+          <div style="display:flex; align-items:center; gap:14px;"><span style="width:8px;height:8px;border-radius:50%;background:#B69B77;flex:none;"></span><span style="font-size:15.5px; color:#3E443B; font-weight:600;">+52 33 1425 5183 · WhatsApp</span></div>
+          <div style="display:flex; align-items:center; gap:14px;"><span style="width:8px;height:8px;border-radius:50%;background:#B69B77;flex:none;"></span><span style="font-size:15.5px; color:#3E443B; font-weight:600;">ventas@haciendaagave.com</span></div>
+        </div>
+      </div>
+
+      <div data-reveal="" data-reveal-delay="120" style="background:#FFFFFF; border:1px solid rgba(182,155,119,0.4); border-radius:14px; padding:42px 38px; box-shadow:0 18px 40px rgba(47,51,44,0.12);">
+        <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(182,155,119,0.16); border:1px solid rgba(182,155,119,0.4); padding:7px 14px; border-radius:999px; margin-bottom:20px;">
+          <span style="width:7px; height:7px; border-radius:50%; background:#B69B77;"></span>
+          <span style="font-size:11.5px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:#8A7253;">Oferta limitada</span>
+        </div>
+        <div style="font-family:var(--font-display); font-weight:600; font-size:31px; line-height:1.14; color:#3E443B;">Déjanos tus datos y obtén oferta exclusiva.</div>
+        <div style="font-size:14px; line-height:1.55; color:#6E7468; margin-top:12px;">Casas totalmente equipadas apartando con <strong style="color:#B69B77; font-weight:800;">$50,000</strong>. Oferta limitada.</div>
+        <button data-open-form="" class="ha-cta-primary" style="margin-top:28px; width:100%; background:#B69B77; color:#4F554B; border:none; font-size:15.5px; font-weight:800; padding:16px; border-radius:999px; cursor:pointer; transition:background .2s ease;">Quiero agendar mi visita</button>
+        <a href="https://wa.me/523314255183?text=Hola%2C%20me%20interesa%20Hacienda%20Agave%20Residencial" target="_blank" rel="noopener" style="display:flex; align-items:center; justify-content:center; gap:9px; margin-top:14px; text-decoration:none; color:#3E443B; font-size:14px; font-weight:700;"><span style="display:flex; width:22px; height:22px; border-radius:50%; background:#25D366; align-items:center; justify-content:center;"><svg viewBox="0 0 32 32" width="14" height="14" fill="#FFFFFF"><path d="M16 .4C7.4.4.4 7.4.4 16c0 2.8.7 5.4 2 7.7L.3 31.6l8.1-2.1c2.2 1.2 4.8 1.9 7.5 1.9 8.6 0 15.6-7 15.6-15.6S24.6.4 16 .4zm0 28.4c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5c-1.3-2.1-2-4.5-2-6.9C2.3 8.5 8.4 2.4 16 2.4S29.7 8.5 29.7 16 23.6 28.8 16 28.8zm7.6-9.7c-.4-.2-2.5-1.2-2.8-1.4-.4-.1-.7-.2-.9.2-.3.4-1 1.4-1.3 1.6-.2.3-.5.3-.8.1-.4-.2-1.8-.7-3.4-2.1-1.2-1.1-2.1-2.5-2.3-2.9-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.2-1.3-3-.3-.8-.7-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.3s1.4 3.8 1.6 4.1c.2.3 2.8 4.3 6.8 6 .9.4 1.7.6 2.3.8.9.3 1.8.3 2.5.2.8-.1 2.5-1 2.8-2 .4-1 .4-1.8.3-2-.1-.2-.4-.3-.8-.5z"></path></svg></span>O escríbenos por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="background:#3E443B; padding:64px 40px 40px;">
+    <div style="max-width:1280px; margin:0 auto;">
+      <div class="ha-two-col" style="display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:48px; padding-bottom:48px; border-bottom:1px solid rgba(255,255,255,0.1);">
+        <div>
+          <div style="display:flex; align-items:center; gap:13px; margin-bottom:18px;">
+            <span style="display:flex; align-items:center; justify-content:center; height:46px; padding:0 12px; background:#F4F3EE; border:1px solid rgba(182,155,119,0.45); border-radius:10px;"><img loading="lazy" src="066ffba5-f9eb-4cf7-bf53-46e530793bf2.webp" alt="Hacienda Agave Residencial" style="height:30px; width:auto; display:block;"></span>
+            <span style="display:flex; flex-direction:column; line-height:1;"><span style="font-family:var(--font-display); font-size:22px; font-weight:600; letter-spacing:0.04em; color:#FFFFFF;">Hacienda Agave</span><span style="font-size:9.5px; font-weight:700; letter-spacing:0.42em; color:#B69B77; margin-top:3px;">RESIDENCIAL</span></span>
+          </div>
+          <p style="font-size:14.5px; line-height:1.6; color:rgba(250,247,240,0.55); max-width:38ch;">Casas de 123 m² en un coto privado y arbolado. Constitución 300, Tlajomulco de Zúñiga, Jal.</p>
+        </div>
+        <div>
+          <div style="font-size:11px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:#B69B77; margin-bottom:16px;">Explora</div>
+          <div style="display:flex; flex-direction:column; gap:11px;">
+            <a class="ha-link" href="#residencial" style="text-decoration:none; color:rgba(250,247,240,0.75); font-size:14.5px;">El residencial</a>
+            <a class="ha-link" href="#modelos" style="text-decoration:none; color:rgba(250,247,240,0.75); font-size:14.5px;">Modelos</a>
+            <a class="ha-link" href="#galeria" style="text-decoration:none; color:rgba(250,247,240,0.75); font-size:14.5px;">Galería</a>
+            <a class="ha-link" href="#amenidades" style="text-decoration:none; color:rgba(250,247,240,0.75); font-size:14.5px;">Amenidades</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:11px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:#B69B77; margin-bottom:16px;">Contacto</div>
+          <div style="display:flex; flex-direction:column; gap:11px;">
+            <span style="color:rgba(250,247,240,0.75); font-size:14.5px;">+52 33 1425 5183</span>
+            <span style="color:rgba(250,247,240,0.75); font-size:14.5px;">ventas@haciendaagave.com</span>
+            <a class="ha-cta-primary" href="#contacto" style="margin-top:6px; display:inline-block; text-align:center; text-decoration:none; background:#B69B77; color:#4F554B; font-size:13.5px; font-weight:800; padding:11px 20px; border-radius:999px; transition:background .2s ease;">Agendar visita</a>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; padding-top:26px;">
+        <span style="font-size:12.5px; color:rgba(250,247,240,0.4);">© 2026 Hacienda Agave Residencial. Todos los derechos reservados.</span>
+        <span style="font-size:12.5px; color:rgba(250,247,240,0.4);">Imágenes ilustrativas. Sujeto a disponibilidad. · Desarrollado por <span style="color:#B69B77; font-weight:700;">Golden Sub</span>.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a class="ha-wa" href="https://wa.me/523314255183?text=Hola%2C%20me%20interesa%20Hacienda%20Agave%20Residencial" target="_blank" rel="noopener" id="ha-wa-btn" aria-label="Escríbenos por WhatsApp" style="position:fixed; right:16px; bottom:20px; z-index:9999; z-index:90; display:flex; align-items:center; justify-content:center; width:58px; height:58px; border-radius:50%; background:#25D366; box-shadow:0 10px 28px rgba(37,211,102,0.45);">
+    <svg viewBox="0 0 32 32" width="31" height="31" fill="#FFFFFF"><path d="M16 .4C7.4.4.4 7.4.4 16c0 2.8.7 5.4 2 7.7L.3 31.6l8.1-2.1c2.2 1.2 4.8 1.9 7.5 1.9 8.6 0 15.6-7 15.6-15.6S24.6.4 16 .4zm0 28.4c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5c-1.3-2.1-2-4.5-2-6.9C2.3 8.5 8.4 2.4 16 2.4S29.7 8.5 29.7 16 23.6 28.8 16 28.8zm7.6-9.7c-.4-.2-2.5-1.2-2.8-1.4-.4-.1-.7-.2-.9.2-.3.4-1 1.4-1.3 1.6-.2.3-.5.3-.8.1-.4-.2-1.8-.7-3.4-2.1-1.2-1.1-2.1-2.5-2.3-2.9-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.2-1.3-3-.3-.8-.7-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.3s1.4 3.8 1.6 4.1c.2.3 2.8 4.3 6.8 6 .9.4 1.7.6 2.3.8.9.3 1.8.3 2.5.2.8-.1 2.5-1 2.8-2 .4-1 .4-1.8.3-2-.1-.2-.4-.3-.8-.5z"></path></svg>
+  </a>
+
+  <!-- FORM MODAL -->
+  <div data-form-modal="" style="position:fixed; inset:0; z-index:100; display:none; align-items:center; justify-content:center; padding:20px; background:rgba(47,51,44,0.62); backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px); opacity:0; transition:opacity .3s ease;">
+    <div data-form-dialog="" style="position:relative; width:100%; max-width:560px; max-height:92vh; overflow-y:auto; background:#FFFFFF; border-radius:16px; box-shadow:0 30px 80px rgba(0,0,0,0.45); transform:translateY(14px) scale(0.98); transition:transform .35s cubic-bezier(0.16,1,0.3,1);">
+      <button data-close-form="" class="ha-close" aria-label="Cerrar" style="position:absolute; top:14px; right:14px; z-index:3; width:38px; height:38px; border-radius:50%; border:none; background:#E0DFD7; color:#3E443B; font-size:22px; line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:background .2s ease;">×</button>
+      <div style="padding:36px 32px 6px;">
+        <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(182,155,119,0.16); border:1px solid rgba(182,155,119,0.4); padding:6px 13px; border-radius:999px; margin-bottom:16px;">
+          <span style="width:7px; height:7px; border-radius:50%; background:#B69B77;"></span>
+          <span style="font-size:11px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:#8A7253;">Oferta limitada</span>
+        </div>
+        <div style="font-family:var(--font-display); font-weight:600; font-size:27px; line-height:1.15; color:#3E443B;">Déjanos tus datos y obtén oferta exclusiva.</div>
+        <div style="font-size:13.5px; line-height:1.55; color:#6E7468; margin-top:9px;">Casas totalmente equipadas apartando con <strong style="color:#B69B77; font-weight:800;">$50,000</strong>. Oferta limitada.</div>
+      </div>
+      <div style="padding:12px 22px 24px;">
+        <iframe src="https://crm.goldensub.com/widget/form/NT4DbLMDfidOjFtlzdDC" style="width:100%; height:480px; border:none; border-radius:8px; display:block;" id="inline-NT4DbLMDfidOjFtlzdDC" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Hacienda Agave - Form sencillo" data-height="425" data-layout-iframe-id="inline-NT4DbLMDfidOjFtlzdDC" data-form-id="NT4DbLMDfidOjFtlzdDC" title="Hacienda Agave - Form sencillo"></iframe>
+      </div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="">
+class Component extends DCLogic {
+  state = { sent: false };
+
+  componentDidMount() {
+    if (this._init) return; this._init = true;
+    requestAnimationFrame(() => this.setupMotion());
+  }
+
+  setupMotion() {
+    // Scroll reveal
+    const els = document.querySelectorAll('[data-reveal]');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const el = e.target;
+          const d = parseInt(el.getAttribute('data-reveal-delay') || '0', 10);
+          setTimeout(() => { el.style.opacity = '1'; el.style.transform = 'none'; }, d);
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -7% 0px' });
+    els.forEach(el => {
+      const r = el.getBoundingClientRect();
+      const inView = r.top < (window.innerHeight || 800) * 0.95 && r.bottom > 0;
+      if (inView) { el.style.opacity = '1'; el.style.transform = 'none'; return; }
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity .7s cubic-bezier(0.16,1,0.3,1), transform .7s cubic-bezier(0.16,1,0.3,1)';
+      el.style.willChange = 'opacity, transform';
+      io.observe(el);
+    });
+
+    // Count up
+    const nums = document.querySelectorAll('[data-count]');
+    const io2 = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        const target = parseFloat(el.getAttribute('data-count'));
+        const dec = (el.getAttribute('data-count').indexOf('.') > -1) ? 1 : 0;
+        const suffix = el.getAttribute('data-suffix') || '';
+        const prefix = el.getAttribute('data-prefix') || '';
+        const dur = 1300; const start = performance.now();
+        const step = (now) => {
+          const p = Math.min(1, (now - start) / dur);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = prefix + (target * eased).toFixed(dec) + suffix;
+          if (p < 1) requestAnimationFrame(step);
+          else el.textContent = prefix + target.toFixed(dec) + suffix;
+        };
+        requestAnimationFrame(step);
+        io2.unobserve(el);
+      });
+    }, { threshold: 0.6 });
+    nums.forEach(n => io2.observe(n));
+
+    // Progress bars
+    const bars = document.querySelectorAll('[data-bar]');
+    const io3 = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        setTimeout(() => { el.style.width = el.getAttribute('data-bar-pct') + '%'; }, 180);
+        io3.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    bars.forEach(b => io3.observe(b));
+
+    // Safety fallback: guarantee visibility even if IntersectionObserver never fires
+    setTimeout(() => {
+      els.forEach(el => { if (el.style.opacity !== '1') { el.style.opacity = '1'; el.style.transform = 'none'; } });
+      nums.forEach(el => {
+        if (el.textContent === '0' || el.textContent === '') {
+          const t = parseFloat(el.getAttribute('data-count'));
+          const dec = el.getAttribute('data-count').indexOf('.') > -1 ? 1 : 0;
+          el.textContent = (el.getAttribute('data-prefix') || '') + t.toFixed(dec) + (el.getAttribute('data-suffix') || '');
+        }
+      });
+      bars.forEach(b => { if (!b.style.width || b.style.width === '0px' || b.style.width === '0%') b.style.width = b.getAttribute('data-bar-pct') + '%'; });
+    }, 1800);
+
+    // Nav scroll state
+    const nav = document.querySelector('[data-nav]');
+    if (nav) {
+      const onScroll = () => {
+        if (window.scrollY > 48) {
+          nav.style.background = 'rgba(47,51,44,0.82)';
+          nav.style.borderBottomColor = 'rgba(255,255,255,0.12)';
+        } else {
+          nav.style.background = 'rgba(47,51,44,0)';
+          nav.style.borderBottomColor = 'transparent';
+        }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    }
+
+    // Vertical tour video + synced captions
+    const tour = document.querySelector('[data-tour]');
+    if (tour) {
+      const cues = Array.prototype.slice.call(document.querySelectorAll('[data-cue]'));
+      const update = () => {
+        const t = tour.currentTime;
+        let activeIdx = -1;
+        cues.forEach((c, i) => { if (t >= parseFloat(c.getAttribute('data-cue-t'))) activeIdx = i; });
+        cues.forEach((c, i) => {
+          const shown = t >= parseFloat(c.getAttribute('data-cue-t'));
+          c.style.opacity = shown ? '1' : '0';
+          c.style.transform = shown ? 'none' : 'translateX(20px)';
+          const active = i === activeIdx;
+          c.style.borderColor = active ? 'rgba(182,155,119,0.7)' : 'rgba(255,255,255,0.12)';
+          c.style.background = active ? 'rgba(182,155,119,0.16)' : 'rgba(255,255,255,0.03)';
+          const num = c.querySelector('[data-cue-num]');
+          if (num) num.style.color = active ? '#FFFFFF' : '#CDB793';
+        });
+      };
+      tour.addEventListener('timeupdate', update);
+      tour.addEventListener('seeked', update);
+      tour.addEventListener('play', update);
+      const tryPlay = () => { const p = tour.play(); if (p && p.catch) p.catch(() => {}); };
+      tour.addEventListener('loadeddata', tryPlay);
+      tryPlay();
+      // Play when the video scrolls into view (helps autoplay policies)
+      if ('IntersectionObserver' in window) {
+        const vio = new IntersectionObserver((ents) => {
+          ents.forEach(e => { if (e.isIntersecting && tour.paused) tryPlay(); });
+        }, { threshold: 0.35 });
+        vio.observe(tour);
+      }
+      // Click video to pause/resume
+      tour.addEventListener('click', () => { if (tour.paused) tryPlay(); else tour.pause(); });
+      const sound = document.querySelector('[data-sound]');
+      const icoOn = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.6 6.4a8 8 0 0 1 0 11.2"/></svg>';
+      const icoOff = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><line x1="16" y1="9" x2="22" y2="15"/><line x1="22" y1="9" x2="16" y2="15"/></svg>';
+      if (sound) {
+        sound.innerHTML = icoOff;
+        sound.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          tour.muted = !tour.muted;
+          sound.innerHTML = tour.muted ? icoOff : icoOn;
+          if (!tour.muted) tryPlay();
+        });
+      }
+      update();
+    }
+    // Form popup modal
+    const modal = document.querySelector('[data-form-modal]');
+    if (modal) {
+      const dialog = modal.querySelector('[data-form-dialog]');
+      const openForm = () => {
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+        requestAnimationFrame(() => { modal.style.opacity = '1'; if (dialog) dialog.style.transform = 'translateY(0) scale(1)'; });
+      };
+      const closeForm = () => {
+        modal.style.opacity = '0';
+        if (dialog) dialog.style.transform = 'translateY(14px) scale(0.98)';
+        document.body.style.overflow = '';
+        setTimeout(() => { modal.style.display = 'none'; }, 320);
+      };
+      document.querySelectorAll('a[href="#contacto"], [data-open-form]').forEach(el => el.addEventListener('click', (e) => { e.preventDefault(); openForm(); }));
+      modal.querySelectorAll('[data-close-form]').forEach(b => b.addEventListener('click', closeForm));
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeForm(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.style.display === 'flex') closeForm(); });
+    }
+  }
+
+  renderVals() {
+    return {
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      onSubmit: (e) => { e.preventDefault(); this.setState({ sent: true }); },
+    };
+  }
+}
+</script>
+
+
+<script src="https://crm.goldensub.com/js/form_embed.js" defer></script>
+
+
+
+
+
+<!-- ═══════════════════════════════════════════════════
+     RESPONSIVE STYLES — MOBILE & TABLET
+     Desktop (≥1024px) is NOT touched here.
+═══════════════════════════════════════════════════ -->
+<style>
+/* ════════════════════════════════
+   TABLET  768px – 1023px
+════════════════════════════════ */
+@media (max-width: 1023px) {
+  /* Nav */
+  .ha-nav-links { display: none !important; }
+
+  /* Global overflow guard */
+  body, html { overflow-x: hidden; max-width: 100vw; }
+  * { box-sizing: border-box; }
+
+  /* Sections */
+  .ha-section { padding: 72px 32px !important; }
+
+  /* Hero */
+  .ha-hero-title { font-size: 42px !important; max-width: 100% !important; }
+  header { padding: 0 !important; }
+  header > div[style*="z-index:2"] { padding: 0 32px !important; }
+
+  /* Two-col → single col */
+  .ha-two-col {
+    grid-template-columns: 1fr !important;
+    gap: 40px !important;
+  }
+  /* Models */
+  .ha-models { grid-template-columns: 1fr !important; gap: 24px !important; }
+
+  /* Gallery: 2 columns */
+  .ha-gallery {
+    grid-template-columns: 1fr 1fr !important;
+    grid-auto-rows: 160px !important;
+  }
+  .ha-gallery-item { grid-column: auto !important; grid-row: auto !important; }
+
+  /* Time strip: 2×2 */
+  #ha-time-strip {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px !important;
+  }
+  #ha-time-strip > div { border-left: none !important; }
+  #ha-time-strip > div:nth-child(even) { border-left: 1px solid rgba(47,51,44,0.1) !important; }
+
+  /* WhatsApp */
+  #ha-wa-btn { right: 16px !important; bottom: 20px !important; }
+}
+
+/* ════════════════════════════════
+   MOBILE  320px – 767px
+════════════════════════════════ */
+@media (max-width: 767px) {
+  /* Global */
+  body, html { overflow-x: hidden; max-width: 100vw; }
+  * { box-sizing: border-box; }
+  img, video, iframe, svg { max-width: 100%; }
+
+  /* Nav */
+  [data-nav=""] { padding: 14px 20px !important; }
+
+  /* Sections padding */
+  .ha-section { padding: 56px 20px !important; }
+
+  /* ── HERO ── */
+  .ha-hero-title {
+    font-size: 34px !important;
+    line-height: 1.1 !important;
+    max-width: 100% !important;
+    word-break: break-word;
+  }
+  header { min-height: 100svh !important; }
+  header > div[style*="z-index:2"] {
+    padding: 90px 20px 40px !important;
+    max-width: 100% !important;
+  }
+  /* Hide "Descubre" arrow – overlaps buttons */
+  header [style*="ha-bob"] { display: none !important; }
+
+  /* Hero subtitle */
+  header p[style] { font-size: 15px !important; line-height: 1.6 !important; }
+
+  /* Hero CTA buttons: stack full-width */
+  header [style*="display:flex"][style*="gap:14px"],
+  header [style*="display:flex"][style*="gap:16px"] {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+    width: 100% !important;
+  }
+  header a[href="#modelos"],
+  header [data-open-form] {
+    width: 100% !important;
+    text-align: center !important;
+    display: block !important;
+  }
+  .ha-cta-primary, .ha-cta-ghost { white-space: normal !important; }
+
+  /* ── RESIDENCIAL / TWO-COL ── */
+  .ha-two-col {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+
+  /* Section headings */
+  h2[style*="font-size:52px"] { font-size: 32px !important; line-height: 1.15 !important; }
+  h2[style*="font-size:46px"] { font-size: 30px !important; line-height: 1.15 !important; }
+  h2[style*="font-size:44px"] { font-size: 28px !important; line-height: 1.15 !important; }
+  h2[style*="font-size:42px"] { font-size: 28px !important; }
+  h2[style*="font-size:40px"] { font-size: 26px !important; }
+  h2[style*="font-size:38px"] { font-size: 24px !important; }
+  p[style*="font-size:18px"]  { font-size: 15px !important; line-height: 1.65 !important; }
+  p[style*="font-size:17px"]  { font-size: 14.5px !important; }
+
+  /* ── MODELS ── */
+  .ha-models { grid-template-columns: 1fr !important; gap: 20px !important; }
+
+  /* ── GALLERY ── */
+  .ha-gallery {
+    grid-template-columns: 1fr 1fr !important;
+    grid-auto-rows: 120px !important;
+  }
+  .ha-gallery-item { grid-column: auto !important; grid-row: auto !important; }
+
+  /* ── TIME STRIP (proximity cards) ── */
+  #ha-time-strip {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px 10px !important;
+    padding: 24px 16px !important;
+  }
+  #ha-time-strip > div {
+    border-left: none !important;
+    padding: 0 6px !important;
+  }
+  #ha-time-strip > div:nth-child(even) {
+    border-left: 1px solid rgba(47,51,44,0.1) !important;
+  }
+  #ha-time-strip [style*="font-size:30px"] { font-size: 24px !important; }
+
+  /* ── VIDEO TOUR ── */
+  /* Hide text cues list on mobile */
+  [data-cue] { display: none !important; }
+  /* Video container: full width */
+  [data-reveal][style*="max-width:330px"] {
+    max-width: 100% !important;
+    aspect-ratio: 9/16 !important;
+  }
+
+  /* ── MAP ── */
+  #ubicacion img,
+  #ubicacion [style*="border-radius"] img { width: 100% !important; height: auto !important; }
+
+  /* ── CONTACT ── */
+  #contacto [style*="padding:42px 38px"] {
+    padding: 28px 20px !important;
+  }
+  #contacto h2 { font-size: 28px !important; }
+
+  /* ── FORM IFRAME ── */
+  #contacto iframe,
+  [id^="inline-"] { height: 480px !important; }
+
+  /* ── FOOTER / LAST SECTION ── */
+  footer .ha-two-col { gap: 24px !important; }
+
+  /* ── HERO BUTTONS: equal width ── */
+  header .ha-cta-primary,
+  header a[href="#modelos"] {
+    width: 100% !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+    display: block !important;
+  }
+
+  /* ── STATS GRID: 2×2, smaller text ── */
+  #ha-stats-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 24px 16px !important;
+    padding: 40px 20px !important;
+  }
+  #ha-stats-grid [style*="font-size:58px"] {
+    font-size: 36px !important;
+  }
+  #ha-stats-grid [style*="font-size:13px"] {
+    font-size: 11px !important;
+  }
+  #ha-stats-grid > div {
+    border-left: none !important;
+    padding: 0 !important;
+  }
+  #ha-stats-grid > div:nth-child(even) {
+    border-left: 1px solid rgba(255,255,255,0.12) !important;
+  }
+
+  /* ── WHATSAPP: 65% from top ── */
+  #ha-wa-btn {
+    top: 80% !important;
+    bottom: auto !important;
+    right: 12px !important;
+    width: 50px !important;
+    height: 50px !important;
+    z-index: 9999 !important;
+  }
+
+  /* ── BREATHING ROOM: top (nav) + bottom (footer credit) ── */
+  #top { padding-top: 70px !important; }
+  footer, body > div:last-of-type { padding-bottom: 24px !important; }
+
+  /* ── PREVENT HORIZONTAL SCROLL ── */
+  section, header, nav, footer, div { max-width: 100%; }
+}
+</style>
+
+
+
+<style>
+/* ── DESKTOP ONLY: video tour two-column layout ── */
+@media (min-width: 1024px) {
+  #ha-tour-grid {
+    display: grid !important;
+    grid-template-columns: 0.82fr 1.18fr !important;
+    gap: 56px !important;
+    align-items: center !important;
+  }
+  #ha-tour-grid [data-cue] {
+    display: flex !important;
+  }
+}
+</style>
+</body></html>
